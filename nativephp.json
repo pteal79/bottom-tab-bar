@@ -1,0 +1,10 @@
+{
+    "namespace": "BottomTabBar",
+    "platforms": [
+        "ios"
+    ],
+    "ios": {
+        "min_version": 18.2,
+        "init_function": "registerPTealBottomTabBar"
+    }
+}

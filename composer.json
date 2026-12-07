@@ -1,0 +1,49 @@
+{
+    "name": "pteal79/bottom-tab-bar",
+    "description": "Bottom tab bar with icons for NativePHP Mobile on iPad, where iPadOS otherwise shows a text-only tab bar at the top",
+    "type": "nativephp-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Peter Teal",
+            "email": "info@middevondigital.co.uk"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "nativephp/mobile": "^4.7"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.0|^4.0|^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PTeal79\\BottomTabBar\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PTeal79\\BottomTabBar\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "PTeal79\\BottomTabBar\\BottomTabBarServiceProvider"
+            ]
+        },
+        "nativephp": {
+            "manifest": "nativephp.json"
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
